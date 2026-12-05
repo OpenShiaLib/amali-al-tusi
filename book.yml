@@ -1,0 +1,20 @@
+slug: amali-al-tusi
+source_id: 2383
+source_key: "2383-ar-alamali"
+title:
+  original: "امالي الطوسي"
+  en: "Amali al-Tusi"
+author:
+  original: "محمد بن حسن شیخ طوسی ( شیخ الطائفه )"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
