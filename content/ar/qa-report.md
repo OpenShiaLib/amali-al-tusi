@@ -1,0 +1,48 @@
+# Source QA — amali-al-tusi (ar)
+
+**Verdict:** source QA clean
+
+| metric | value |
+|---|---|
+| chapters | 613 |
+| blocks | 7090 |
+| source → extracted chars | 1,193,813 → 1,193,819 (-0.001% lost) |
+| print page markers | 920 |
+| footnote refs / bodies | 799 / 794 |
+
+## Blocking (0)
+
+- none
+
+## Warnings (27)
+
+- duplicate chapter title x2: التعلم والعمل والعلم لله
+- duplicate chapter title x2: حب عليّ (عَلَيهِ السَّلَامُ)
+- duplicate chapter title x2: قول حذيفة: إن آية الجنّة والهداة إليها إلى يوم القيامة لآل م
+- duplicate chapter title x2: دعاء رسول الله (صَلَّى اللّه عَلَيْهِ وَآلِهِ) لبني عبد المط
+- duplicate chapter title x2: خطبة الحسن (عَلَيهِ السَّلَامُ) بعد البيعة له
+- duplicate chapter title x4: موعظة لعليّ (عَلَيهِ السَّلَامُ)
+- duplicate chapter title x2: حديث المنزلة
+- duplicate chapter title x2: نزول آية التطهير
+- duplicate chapter title x2: نزول قوله (تعالى): (ومن الناس من يشري...)
+- duplicate chapter title x2: حديث المناجاة
+- duplicate chapter title x4: اشارة:
+- duplicate chapter title x4: موعظة للصادق (عَلَيهِ السَّلَامُ)
+- duplicate chapter title x2: البر بالوالدين
+- duplicate chapter title x2: الشفاء بطين قبر الحسين (عَلَيهِ السَّلَامُ)
+- duplicate chapter title x4: حديث الاسراء
+- duplicate chapter title x4: حديث السفينة
+- duplicate chapter title x4: فضائل عليّ (عَلَيهِ السَّلَامُ)
+- duplicate chapter title x2: منافع أكل الزبيب
+- duplicate chapter title x2: بكاء الصادق (عَلَيهِ السَّلَامُ) لشهادة زيد
+- duplicate chapter title x2: قضاء حاجة المؤمن
+- duplicate chapter title x2: خطبة الحسن (عَلَيهِ السَّلَامُ) بعد الصلح مع معاوية
+- duplicate chapter title x2: صفات الشيعة
+- duplicate chapter title x2: المرء مع من أحبّ
+- 193 paragraph(s) shorter than 12 chars — check for fragments
+- 2 chapter(s) with <=2 blocks
+- back-matter chapter(s), decide keep/mark: تعريف مرکز
+- 3 footnote reference(s) with no body (first: ch-009: ['28'])
+
+---
+Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
