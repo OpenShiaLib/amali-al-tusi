@@ -5,16 +5,16 @@
 | metric | value |
 |---|---|
 | chapters | 683 |
-| blocks | 6585 |
-| source → extracted chars | 1,193,779 → 1,193,814 (0.0% lost) |
+| blocks | 5422 |
+| source → extracted chars | 1,164,441 → 1,164,447 (0.0% lost) |
 | print page markers | 920 |
-| footnote refs / bodies | 781 / 776 |
+| footnote refs / bodies | 794 / 794 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (28)
+## Warnings (27)
 
 - duplicate chapter title x2: قول الصادق (عَلَيهِ السَّلَامُ) في هشام بن الحكم
 - duplicate chapter title x2: التعلم والعمل والعلم لله
@@ -40,10 +40,9 @@
 - duplicate chapter title x2: خطبة الحسن (عَلَيهِ السَّلَامُ) بعد الصلح مع معاوية
 - duplicate chapter title x2: صفات الشيعة
 - duplicate chapter title x2: المرء مع من أحبّ
-- 27 paragraph(s) shorter than 12 chars — check for fragments
+- 19 paragraph(s) shorter than 12 chars — check for fragments
 - 73 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
-- 4 footnote reference(s) with no body (first: ch-011: ['3'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
